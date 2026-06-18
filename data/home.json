@@ -1,0 +1,72 @@
+{
+  "hero": {
+    "title": ["Sáng tạo.", "Phát triển.", "Kiếm tiền."],
+    "subtitle": "Chúng tôi giúp nhà sáng tạo và thương hiệu lan tỏa mạnh mẽ — tăng tầm ảnh hưởng, tương tác và doanh thu 🚀",
+    "stats": [
+      { "value": "100B", "label": "lượt xem mỗi tháng" },
+      { "value": "60", "label": "nền tảng phân phối" },
+      { "value": "15K", "label": "influencer" }
+    ]
+  },
+  "who": {
+    "title": "Chúng tôi là ai",
+    "text": "UPPOW là đơn vị dẫn đầu toàn cầu về truyền thông số, kiến tạo thành công lan tỏa cho nhà sáng tạo và thương hiệu trên toàn thế giới. Tập đoàn gồm nhiều công ty hoạt động trong ba mảng kinh doanh năng động",
+    "cta": { "label": "Về UPPOW", "href": "/about" },
+    "partners": [
+      { "name": "mediacube", "href": "https://mediacube.io" },
+      { "name": "Underscore Talent", "href": "/about" },
+      { "name": "UPPOW Media", "href": "/our-brands" }
+    ]
+  },
+  "stack": [
+    {
+      "title": "Cho nhà sáng tạo\n& nghệ sĩ",
+      "desc": "Nền tảng một điểm đến cho hành trình nhà sáng tạo — với dữ liệu, báo cáo tài chính và mọi thứ bạn cần",
+      "href": "/for-creators",
+      "gradient": "from-[#7c2bff] via-[#9b1bff] to-[#1a0a3a]"
+    },
+    {
+      "title": "Cho thương hiệu\n& nhà quảng cáo",
+      "desc": "Với mạng lưới kênh trực tuyến và nhà sáng tạo lớn nhất, chúng tôi mang đến chiến lược nội dung dựa trên dữ liệu, được điều chỉnh chính xác theo mục tiêu của bạn",
+      "href": "/for-brands",
+      "gradient": "from-[#5b1675] via-[#7a1a8a] to-[#160a3a]"
+    },
+    {
+      "title": "Cho\nnhà xuất bản",
+      "desc": "Phân phối đa nền tảng thật đơn giản",
+      "href": "/for-publishers",
+      "gradient": "from-[#0a6b3f] via-[#0d8a52] to-[#0a1f3a]"
+    },
+    {
+      "title": "Cho nghệ sĩ âm nhạc\n& hãng đĩa",
+      "desc": "Tận dụng sức mạnh của mạng xã hội để tối đa hóa doanh thu âm nhạc và tiếp cận khán giả toàn cầu",
+      "href": "/for-music-artists",
+      "gradient": "from-[#0d8aa3] via-[#1a9bb8] to-[#0a2a4a]"
+    },
+    {
+      "title": "Dịch vụ\nsản xuất",
+      "desc": "Chúng tôi sản xuất những nội dung viral nhất cho khách hàng",
+      "href": "/for-production-services",
+      "gradient": "from-[#1a1a8a] via-[#2a3aff] to-[#0a0a2a]"
+    }
+  ],
+  "join": {
+    "title": "Gia nhập đội ngũ kể chuyện",
+    "text": "Chúng tôi là đội ngũ sáng tạo, chiến lược gia và nhà đổi mới toàn cầu — sản xuất nội dung chạm đến hàng triệu người và định hình tương lai truyền thông số",
+    "cta": { "label": "Gia nhập ngay", "href": "https://jointhesoul.com/" }
+  },
+  "award": {
+    "title": "Sáng tạo đoạt giải",
+    "text": "Tập đoàn UPPOW đã nhận nhiều giải thưởng danh giá, bao gồm các đề cử và giải cao nhất từ Webby, Shorty, Telly, Viddy, Streamy, Stevie và Lovie"
+  },
+  "footerCta": {
+    "title": "Cùng nhau xây dựng tương lai của bạn!",
+    "text": "Biến ý tưởng của bạn thành hiện thực mà bạn đam mê",
+    "cta": { "label": "Liên hệ ngay", "href": "/contacts" }
+  },
+  "cookie": {
+    "text": "Chúng tôi sử dụng cookie để cá nhân hóa nội dung, chạy quảng cáo và phân tích lưu lượng.",
+    "policy": "Chính sách cookie",
+    "button": "Đồng ý"
+  }
+}

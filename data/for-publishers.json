@@ -1,0 +1,97 @@
+{
+  "hero": {
+    "title": "Cho nhà xuất bản",
+    "subtitle": "Biến phân tích thành sức mạnh sáng tạo — data-driven content, licensing, rights, gamedev, OTT và localisation.",
+    "eyebrow": "Dành cho nhà xuất bản"
+  },
+  "intro": {
+    "eyebrow": "Mạng lưới sáng tạo lớn nhất",
+    "title": "Chiến lược nội dung data-driven, được tinh chỉnh cho mục tiêu của bạn",
+    "text": "Tận dụng phân tích khán giả thực, thông tin chi tiết nền tảng và dữ liệu hiệu suất để định hình chiến lược nội dung thực sự hiệu quả — không còn đoán mò. Biến mỗi bài đăng thành kết quả đo lường được."
+  },
+  "services": [
+    {
+      "id": "data",
+      "icon": "📊",
+      "title": "Chiến lược nội dung data-driven",
+      "text": "Tận dụng phân tích khán giả thực, thông tin chi tiết nền tảng và dữ liệu hiệu suất để định hình chiến lược nội dung thực sự hiệu quả — không còn đoán mò. Biến mỗi bài đăng thành kết quả đo lường được.",
+      "subs": [
+        { "icon": "🗓️", "text": "Công cụ lập kế hoạch nội dung — dùng dữ liệu để quyết định đăng gì, ở đâu, khi nào" },
+        { "icon": "📊", "text": "A/B testing & thử nghiệm — thử nhiều loại nội dung để liên tục tinh chỉnh chiến lược" },
+        { "icon": "📝", "text": "Thông tin chi tiết theo nền tảng — tối ưu cho xu hướng và thuật toán riêng của từng nền tảng" }
+      ]
+    },
+    {
+      "id": "licensing",
+      "icon": "📄",
+      "title": "Cấp phép nội dung",
+      "tagline": "Chúng tôi cấp phép. Bạn kiếm tiền.",
+      "text": "Làm cho nội dung của bạn làm việc chăm chỉ hơn bằng cách cấp phép cho các nền tảng và đối tác uy tín. Mở rộng tầm với và tạo doanh thu mới — không cần thêm nỗ lực.",
+      "subs": [
+        { "icon": "💼", "text": "Chúng tôi giúp publishers cấp phép nội dung của họ xuyên suốt các nền tảng — từ mạng truyền thông đến dịch vụ streaming. Xử lý ưu đãi và phân phối, biến archive của bạn thành dòng doanh thu ổn định." }
+      ]
+    },
+    {
+      "id": "social",
+      "icon": "📱",
+      "title": "Quản lý mạng xã hội",
+      "tagline": "Bài đăng tốt hơn. Tác động lớn hơn.",
+      "text": "Tối ưu và phát triển các kênh mạng xã hội của bạn — để nội dung tiếp cận đúng khán giả, đúng thời điểm, với tác động tối đa.",
+      "subs": [
+        { "icon": "📈", "text": "Chúng tôi quản lý mạng xã hội end-to-end — từ lập kế hoạch và đăng tải đến phân tích và tương tác cộng đồng. Nội dung được cá nhân hoá, hiện diện nhất quán, không phiền toái." }
+      ]
+    },
+    {
+      "id": "rights",
+      "icon": "🛡️",
+      "title": "Quản lý quyền",
+      "text": "Giám sát việc sử dụng theo thời gian thực, phát hiện phân phối trái phép và hành động để bảo vệ quyền của bạn — tối đa doanh thu với nỗ lực tối thiểu từ phía bạn.",
+      "subs": [
+        { "icon": "🖥️", "text": "Giám sát quyền tự động — theo dõi nơi và cách nội dung được sử dụng trên toàn cầu và trong thời gian thực" },
+        { "icon": "🔒", "text": "Khôi phục & bảo vệ doanh thu — từ takedown đến monetization claim, giúp khôi phục thu nhập đã mất và ngăn chặn sai phạm trong tương lai" }
+      ]
+    },
+    {
+      "id": "gamedev",
+      "icon": "🎮",
+      "title": "Cho gamedev",
+      "text": "Cách tiếp cận marketing 360° giúp nhà phát triển game mở rộng tầm với, kiếm tiền thông minh hơn và tạo tác động lâu dài. Từ trailer điện ảnh và chiến dịch influencer đến chiến lược mạng xã hội động, PR, localisation và sản xuất hỗ trợ bởi AI — chúng tôi che mọi góc độ.",
+      "subs": [
+        { "icon": "🎬", "text": "Trailer game" },
+        { "icon": "📺", "text": "Kênh YouTube viral" },
+        { "icon": "🎥", "text": "Sản xuất video, animation và AI" },
+        { "icon": "🌐", "text": "Localisation chi phí thấp" },
+        { "icon": "👥", "text": "Chiến dịch influencer marketing" },
+        { "icon": "📣", "text": "Chiến dịch PR" }
+      ]
+    },
+    {
+      "id": "ott",
+      "icon": "📺",
+      "title": "Dịch vụ OTT",
+      "tagline": "Tích hợp OTT liền mạch",
+      "text": "Phân phối và kiếm tiền từ nội dung trên các nền tảng OTT hàng đầu — từ smart TV đến ứng dụng di động — tiếp cận khán giả toàn cầu trực tiếp.",
+      "subs": [
+        { "icon": "🚀", "text": "Dịch vụ OTT của chúng tôi xử lý phát triển ứng dụng, tích hợp nội dung, monetization và phân tích. Khởi chạy trên Samsung TV Plus, Rakuten TV và các nền tảng khác với toàn quyền kiểm soát branding và doanh thu." }
+      ]
+    },
+    {
+      "id": "localisation",
+      "icon": "🌐",
+      "title": "Localisation",
+      "text": "Chúng tôi giúp publishers điều chỉnh nội dung cho các ngôn ngữ, văn hoá và khu vực khác nhau — đảm bảo thông điệp của bạn chạm đến khán giả toàn cầu.",
+      "subs": [
+        { "icon": "🌍", "text": "Điều chỉnh đa ngôn ngữ — vượt xa dịch thuật đơn giản, localize nội dung để phù hợp với sắc thái, tiếng lóng và bối cảnh văn hoá" },
+        { "icon": "🎛️", "text": "Tối ưu hoá khu vực — điều chỉnh nội dung cho phù hợp với xu hướng, sở thích và yêu cầu riêng của từng nền tảng khu vực" }
+      ]
+    }
+  ],
+  "channels": [
+    { "name": "5-Minute Crafts FAST", "reach": "10M+ giờ trên FAST" },
+    { "name": "123 GO! FAST", "reach": "5 kênh FAST" },
+    { "name": "Slick Slime Sam", "reach": "4 kênh" },
+    { "name": "TeenVee (Teen-Z + Avocado Couple)", "reach": "FAST channel" },
+    { "name": "Imagine PlayWorld", "reach": "Kids FAST" }
+  ],
+  "cta": "Hãy cùng hợp tác đưa nền tảng của bạn lên tầm cao mới!"
+}

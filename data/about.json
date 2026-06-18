@@ -1,0 +1,72 @@
+{
+  "hero": {
+    "title": "Chúng tôi là ai",
+    "subtitle": "UPPOW (trước đây là UPPOW Publishing) là nền tảng kinh doanh dành cho nhà sáng tạo hàng đầu, đứng ở trung tâm của ngành công nghiệp sáng tạo"
+  },
+  "stats": [
+    {
+      "value": "5B",
+      "label": "lượt đăng ký trên toàn hệ thống"
+    },
+    {
+      "value": "100B",
+      "label": "lượt xem mỗi tháng"
+    },
+    {
+      "value": "15K",
+      "label": "influencer"
+    }
+  ],
+  "companies": [
+    {
+      "name": "UPPOW Media",
+      "description": "Nhà sản xuất nội dung mạng xã hội hàng đầu thế giới"
+    },
+    {
+      "name": "Underscore Talent",
+      "description": "Quản lý tài năng và dịch vụ dành cho nhà sáng tạo, tập trung vào nội dung cao cấp"
+    },
+    {
+      "name": "Mediacube",
+      "description": "Dịch vụ cho nhà sáng tạo ứng dụng công nghệ với nền tảng thanh toán liền mạch"
+    }
+  ],
+  "viewText": "Hơn một trăm tỷ lượt xem mỗi tháng trên các nền tảng như YouTube, Facebook, Instagram, Snap, TikTok",
+  "intro": "UPPOW tập trung vào sản xuất nội dung số, quản lý tài năng và dịch vụ tài chính cho nhà sáng tạo. Chúng tôi luôn đi đầu trong đổi mới nội dung số, tạo ra hơn một trăm tỷ lượt xem trên mạng xã hội mỗi tháng thông qua hệ thống các thương hiệu giải trí và nhà sáng tạo. Được thành lập năm 2016, công ty có trụ sở chính tại Cyprus, với các studio sản xuất và văn phòng trải rộng khắp châu Âu và Hoa Kỳ. Từ những mẹo vặt thông minh, ý tưởng thủ công sáng tạo, đến các tip làm đẹp và câu đố trí tuệ, các thương hiệu của UPPOW mang đến sự tích cực, tính thực tiễn và niềm vui thuần khiết. Kênh có lượt xem cao nhất của chúng tôi, 5-Minute Crafts, là thương hiệu kỹ thuật số DIY số 1 thế giới và liên tục nằm trong Top 10 các trang Facebook toàn cầu",
+  "brands": [
+    {
+      "name": "5-Minute Crafts",
+      "subs": "300M lượt đăng ký"
+    },
+    {
+      "name": "Bright Side",
+      "subs": "200M lượt đăng ký"
+    },
+    {
+      "name": "123 GO!",
+      "subs": "180M lượt đăng ký"
+    },
+    {
+      "name": "Slick Slime Sam",
+      "subs": "40M lượt đăng ký"
+    },
+    {
+      "name": "Baby Zoo",
+      "subs": "7M lượt đăng ký"
+    },
+    {
+      "name": "Avocado Couple",
+      "subs": "20M lượt đăng ký"
+    },
+    {
+      "name": "Teen-Z",
+      "subs": "5M lượt đăng ký"
+    },
+    {
+      "name": "5-Year Crafts",
+      "subs": "4.5M lượt đăng ký"
+    }
+  ],
+  "remoteText": "Chúng tôi mang đến nội dung hấp dẫn và không thể cưỡng lại cho mọi lứa tuổi bằng 21 ngôn ngữ, và đội ngũ sáng tạo của chúng tôi trải rộng khắp 70 quốc gia và 6 châu lục. Chúng tôi tự hào khi khoảng 80% thành viên làm việc từ xa toàn thời gian. Từ nhà nghiên cứu, họa sĩ hoạt hình, biên tập viên, kỹ thuật viên âm thanh, biên dịch viên, diễn viên lồng tiếng và nhiều vị trí khác, chúng tôi đã xây dựng hệ thống và quy trình tùy chỉnh giúp các đội sản xuất và phân phối phối hợp xuyên suốt một cách trơn tru dù ở bất kỳ đâu trên thế giới.",
+  "tagline": "Từ những người tiên phong trong ngành giải trí đến những nhà lãnh đạo nền kinh tế sáng tạo, UPPOW đang kiến tạo tương lai của nội dung và các nhà sáng tạo trên toàn thế giới"
+}

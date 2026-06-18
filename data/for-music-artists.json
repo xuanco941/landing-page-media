@@ -1,0 +1,64 @@
+{
+  "hero": {
+    "title": "Cho nghệ sĩ âm nhạc & labels",
+    "subtitle": "UPPOW Sound — sức mạnh backend đằng sau mỗi lượt phát. Tối đa hoá doanh thu, bảo vệ quyền và phát triển khán giả toàn cầu.",
+    "eyebrow": "Dành cho nghệ sĩ âm nhạc"
+  },
+  "intro": {
+    "eyebrow": "UPPOW Sound",
+    "title": "Backend sức mạnh đằng sau mỗi lượt phát",
+    "text": "Từ phân phối 360° đến quản lý tiền bản quyền, sản xuất video và đồng bộ quyền — chúng tôi xử lý hậu trường để bạn tập trung vào âm nhạc."
+  },
+  "services": [
+    {
+      "id": "distribution",
+      "icon": "🎵",
+      "title": "Phân phối âm nhạc 360° & thu tiền bản quyền",
+      "tagline": "Chúng tôi theo dõi. Bạn nhận tiền.",
+      "text": "Phân phối âm nhạc của bạn trên tất cả các nền tảng lớn và thu về mỗi đồng bạn được hưởng — với sự minh bạch hoàn toàn và không phiền toái.",
+      "subs": [
+        { "icon": "📡", "text": "Phân phối đến 100+ nền tảng, thu tiền từ mỗi lượt stream và truy cập báo cáo tiền bản quyền sạch — tất cả ở một nơi. Bạn làm nhạc, chúng tôi làm việc đó cho bạn." }
+      ]
+    },
+    {
+      "id": "money",
+      "icon": "💰",
+      "title": "Quản lý tài chính",
+      "text": "Quản lý âm nhạc của bạn như chuyên gia — theo dõi thu nhập, quản lý chi phí và đưa ra quyết định tài chính thông minh hơn.",
+      "subs": [
+        { "icon": "📊", "text": "Tổng quan hoàn chỉnh — nhận cái nhìn chi tiết về thu nhập từ tất cả các dòng doanh thu, không bao giờ mất dấu những gì bạn đã kiếm" },
+        { "icon": "📈", "text": "Tối đa hoá dòng doanh thu — xác định cơ hội thu nhập mới, từ ưu đãi licensing và sync đến doanh số merchandise" }
+      ]
+    },
+    {
+      "id": "strategy",
+      "icon": "🎬",
+      "title": "Chiến lược nội dung & sản xuất MV",
+      "text": "Từ lập kế hoạch chiến lược đến sản xuất chuyên nghiệp MV — chúng tôi biến ý tưởng của bạn thành nội dung hấp dẫn thúc đẩy tăng trưởng.",
+      "subs": [
+        { "icon": "🎥", "text": "Kinh nghiệm chuyên nghiệp cho âm nhạc của bạn — đội ngũ chuyên gia tạo MV và thiết kế âm thanh hấp dẫn, đảm bảo mỗi khung hình nâng tầm câu chuyện đằng sau bản nhạc của bạn." }
+      ]
+    },
+    {
+      "id": "sync",
+      "icon": "📋",
+      "title": "Quản lý quyền Sync & Publishing",
+      "text": "Quản lý quyền sync và publishing của bạn dễ dàng, đảm bảo bạn nhận được thanh toán mỗi khi âm nhạc được sử dụng.",
+      "subs": [
+        { "icon": "🗂️", "text": "Quản lý quyền toàn diện — theo dõi và quản lý quyền âm nhạc để đảm bảo cấp phép đúng và thu tiền bản quyền" },
+        { "icon": "🎯", "text": "Tối đa cơ hội cấp phép sync — đặt âm nhạc của bạn vào TV, phim và quảng cáo để mở khoá dòng doanh thu mới" },
+        { "icon": "💼", "text": "Đảm bảo thu tiền bản quyền chính xác — thu tiền bản quyền xuất bản trên toàn thế giới, đảm bảo bạn được trả cho mỗi lần sử dụng" }
+      ]
+    },
+    {
+      "id": "video",
+      "icon": "🎞️",
+      "title": "Video editing & thiết kế âm thanh",
+      "text": "Biến âm nhạc thành trải nghiệm audiovisual hoàn chỉnh với chỉnh sửa chuyên nghiệp và thiết kế âm thanh.",
+      "subs": [
+        { "icon": "🎧", "text": "Đội ngũ chuyên gia tạo MV hấp dẫn và thiết kế âm thanh phù hợp với tầm nhìn của bạn, đảm bảo mỗi khung hình nâng tầm câu chuyện đằng sau bản nhạc." }
+      ]
+    }
+  ],
+  "cta": "Biến âm nhạc của bạn thành doanh nghiệp toàn cầu."
+}

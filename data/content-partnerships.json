@@ -1,0 +1,111 @@
+{
+  "hero": {
+    "title": "Hợp tác nội dung",
+    "subtitle": "Tiếp cận đúng tệp khán giả mục tiêu nhờ mạng lưới hơn 2,5 tỷ lượt đăng ký và theo dõi của chúng tôi",
+    "eyebrow": "Content Partnerships"
+  },
+  "intro": {
+    "eyebrow": "Linear / FAST Channels",
+    "title": "Các kênh FAST được tuyển chọn cho nền tảng của bạn",
+    "text": "9 kênh tuyến tính được biên tập cẩn thận, hơn 10M+ giờ xem trên FAST/AVOD, sẵn sàng tích hợp vào Samsung TV Plus, Rakuten TV, Pluto TV và hơn 50 nền tảng streaming."
+  },
+  "cta": "Khám phá catalog nội dung của chúng tôi",
+  "stats": [
+    { "value": "2.5B+", "label": "lượt đăng ký và theo dõi" },
+    { "value": "180", "label": "quốc gia được phủ sóng" },
+    { "value": "300+", "label": "tập trên mỗi kênh" },
+    { "value": "21", "label": "ngôn ngữ" },
+    { "value": "9", "label": "kênh tuyến tính được biên tập trên FAST/AVOD" },
+    { "value": "10M+", "label": "tổng số giờ xem trên FAST/AVOD" },
+    { "value": "22", "label": "phút mỗi tập" },
+    { "value": "440", "label": "lượt ra mắt trên các nền tảng streaming" },
+    { "value": "50", "label": "nền tảng streaming" }
+  ],
+  "advantages": [
+    {
+      "icon": "🚀",
+      "title": "Sức mạnh mạng xã hội vượt trội",
+      "text": "UPPOW tận dụng tầm ảnh hưởng mạnh mẽ trên mạng xã hội để quảng bá các lần ra mắt trên nền tảng streaming mới, thúc đẩy lượt xem và nhận diện."
+    },
+    {
+      "icon": "🎉",
+      "title": "Nội dung theo mùa và luôn mới mẻ",
+      "text": "Chúng tôi làm mới các chương trình hàng tháng và cung cấp các tập theo chủ đề xuyên suốt năm phù hợp với các sự kiện đặc biệt như Giáng sinh, Halloween, Lễ Tình nhân."
+    },
+    {
+      "icon": "📺",
+      "title": "Tập phim đạt chuẩn phát sóng",
+      "text": "Các tập dài 22 phút, có phần mở đầu và kết thúc với chuỗi tiêu đề, logo, mô tả và metadata được tùy chỉnh cho đối tượng phát sóng."
+    }
+  ],
+  "channels": [
+    {
+      "id": "5mc",
+      "name": "5-Minute Crafts FAST",
+      "tagline": "Kênh DIY được xem nhiều nhất thế giới",
+      "description": "5-Minute Crafts nổi tiếng toàn cầu với các dự án DIY tích cực, vui nhộn và đầy sáng tạo. Video trên kênh này chắc chắn sẽ truyền cảm hứng và khơi dậy tia sáng tạo trong mỗi chúng ta.",
+      "stats": [
+        { "value": "300M+", "label": "YouTube subscribers" },
+        { "value": "Top 5", "label": "Facebook page toàn cầu" },
+        { "value": "55M+", "label": "Instagram followers" },
+        { "value": "20", "label": "ngôn ngữ sản xuất" }
+      ],
+      "gradient": "from-pink-500 to-rose-500"
+    },
+    {
+      "id": "123go",
+      "name": "123 GO!",
+      "tagline": "Makeup, pranks và life hacks",
+      "description": "Từ mẹo makeup và fashion dễ thương, đến prank nhẹ nhàng và quan sát hài hước — 123 GO! mang đến video giải trí tích cực về mọi thứ đang trending.",
+      "stats": [
+        { "value": "180M+", "label": "cross-platform subscribers" },
+        { "value": "4.8B+", "label": "lượt xem YouTube" },
+        { "value": "6.9M", "label": "TikTok followers" },
+        { "value": "19", "label": "ngôn ngữ sản xuất" }
+      ],
+      "gradient": "from-cyan-500 to-blue-500"
+    },
+    {
+      "id": "slick",
+      "name": "Slick Slime Sam",
+      "tagline": "Bạn đồng hành slime cho mọi dự án",
+      "description": "Bạn đã thấy slime biết nói chưa? Hãy gặp Slick Slime Sam — pink, hài hước và sẵn sàng giúp bạn với mọi dự án DIY hay life hack mới nhất.",
+      "stats": [
+        { "value": "40M+", "label": "YouTube subscribers" },
+        { "value": "3.5B+", "label": "lifetime YouTube views" },
+        { "value": "2B+", "label": "phút xem / tháng" },
+        { "value": "17", "label": "ngôn ngữ sản xuất" }
+      ],
+      "gradient": "from-fuchsia-500 to-purple-500"
+    },
+    {
+      "id": "teenvee",
+      "name": "TeenVee (Teen-Z + Avocado Couple)",
+      "tagline": "Hai show tuyệt vời cho giới trẻ",
+      "description": "TeenVee là hai show tuyệt vời! Teen-Z kể những câu chuyện hài hước về học sinh trong các tình huống awkward. Avocado Couple kết hợp hoạt hình và hài hước để làm nổi bật nhiều khía cạnh của các mối quan hệ.",
+      "stats": [
+        { "value": "25M+", "label": "cross-platform subscribers" },
+        { "value": "4.3B+", "label": "lượt xem YouTube" },
+        { "value": "4", "label": "ngôn ngữ" }
+      ],
+      "gradient": "from-amber-500 to-orange-500"
+    },
+    {
+      "id": "imagine",
+      "name": "Imagine PlayWorld",
+      "tagline": "Thế giới diệu kỳ cho trẻ em",
+      "description": "Chào mừng đến thế giới đặc biệt này, nơi nghệ thuật, crafts và fantasy gặp nhau trong cơn lốc giải trí! Đây là kênh tuyệt đỉnh cho cha mẹ, người giám hộ và trẻ em — nơi trí tưởng tượng và sáng tạo không có giới hạn. Từ UPPOW Publishing và Banijay Kids & Family đoạt giải.",
+      "stats": [
+        { "value": "38.4B+", "label": "lifetime YouTube views" },
+        { "value": "200+", "label": "territories phát sóng" },
+        { "value": "🏆", "label": "RTS Television Awards" }
+      ],
+      "gradient": "from-emerald-500 to-teal-500"
+    }
+  ],
+  "globalIps": [
+    { "name": "5-Minute Crafts", "reach": "26B+ lượt xem" },
+    { "name": "Slick Slime Sam", "reach": "4.5B+ lượt xem" },
+    { "name": "Mister Maker", "reach": "92% trẻ em Vương quốc Anh tiếp cận" }
+  ]
+}

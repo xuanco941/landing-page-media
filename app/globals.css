@@ -1,0 +1,322 @@
+@import "tailwindcss";
+
+@theme {
+  --color-bg: #f2f2f2;
+  --color-ink: #0a0a0a;
+  --color-ink-2: #1a1a1a;
+  --color-magenta: #fc21c6;
+  --color-blue: #4d6bce;
+  --color-purple: #9929ea;
+  --color-muted: #6b6b6b;
+  --color-line: rgba(0, 0, 0, 0.08);
+  --color-white: #ffffff;
+  --color-black: #000000;
+
+  --font-display: var(--font-archivo), "Archivo", system-ui, sans-serif;
+  --font-body: var(--font-inter), "Inter", system-ui, sans-serif;
+
+  /* Framer-equivalent breakpoints */
+  --breakpoint-xl: 1440px;
+  --breakpoint-lg: 1280px;
+  --breakpoint-md: 1040px;
+  --breakpoint-sm: 768px;
+}
+
+:root {
+  --bg: #f2f2f2;
+  --ink: #0a0a0a;
+  --ink-2: #1a1a1a;
+  --magenta: #fc21c6;
+  --blue: #4d6bce;
+  --purple: #9929ea;
+  --muted: #6b6b6b;
+  --line: rgba(0, 0, 0, 0.08);
+  color-scheme: light;
+}
+
+* {
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+html,
+body {
+  background: var(--bg);
+  color: var(--ink);
+  font-family: var(--font-body);
+}
+
+body {
+  overflow-x: hidden;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-display);
+  font-weight: 600;
+  letter-spacing: -0.02em;
+  line-height: 1.05;
+}
+
+/* Container helpers */
+.soul-container {
+  width: 100%;
+  max-width: 1320px;
+  margin-inline: auto;
+  padding-inline: 32px;
+}
+@media (max-width: 768px) {
+  .soul-container { padding-inline: 20px; }
+}
+
+/* Reveal-on-scroll: ẩn trước khi GSAP kích hoạt (chống FOUC) */
+.reveal-init {
+  opacity: 0;
+  transform: translateY(70px);
+  will-change: transform, opacity;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .reveal-init { opacity: 1; transform: none; }
+  *, *::before, *::after {
+    animation-duration: 0.001ms !important;
+    transition-duration: 0.001ms !important;
+  }
+}
+
+/* Pill button base */
+.pill {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  padding: 14px 28px;
+  border-radius: 999px;
+  font-family: var(--font-display);
+  font-weight: 600;
+  font-size: 16px;
+  line-height: 1;
+  letter-spacing: -0.01em;
+  transition: transform 0.25s ease, background 0.25s ease, color 0.25s ease, box-shadow 0.25s ease;
+  cursor: pointer;
+  border: none;
+  text-decoration: none;
+  white-space: nowrap;
+}
+.pill:hover { transform: translateY(-1px); }
+.pill-primary {
+  background: var(--ink);
+  color: #fff;
+}
+.pill-primary:hover { background: var(--ink-2); box-shadow: 0 10px 30px rgba(0,0,0,0.15); }
+.pill-magenta { background: var(--magenta); color: #fff; }
+.pill-magenta:hover { box-shadow: inset 0 0 0 1px rgba(255,255,255,0.2); }
+.pill-outline { background: transparent; color: var(--ink); box-shadow: inset 0 0 0 1px var(--ink); }
+.pill-outline:hover { background: var(--ink); color: #fff; }
+.pill-white { background: #fff; color: var(--ink); }
+
+/* Section padding */
+.soul-section {
+  padding-block: 100px;
+}
+@media (max-width: 768px) {
+  .soul-section { padding-block: 60px; }
+}
+
+/* Display heading sizes */
+@layer components {
+  .h-display {
+    font-size: clamp(40px, 6vw, 96px);
+    line-height: 0.98;
+    letter-spacing: -0.03em;
+    font-weight: 700;
+  }
+  .hdg-1 {
+    font-size: clamp(32px, 4.4vw, 72px);
+    line-height: 1.02;
+  }
+  .hdg-2 {
+    font-size: clamp(28px, 3.4vw, 56px);
+    line-height: 1.05;
+  }
+  .hdg-3 {
+    font-size: clamp(24px, 2.4vw, 40px);
+    line-height: 1.1;
+  }
+  .hdg-4 {
+    font-size: clamp(20px, 1.8vw, 28px);
+    line-height: 1.15;
+  }
+  .eyebrow {
+    font-family: var(--font-display);
+    font-weight: 600;
+    font-size: 14px;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--magenta);
+    display: inline-block;
+  }
+}
+
+/* Letter color span */
+.letter {
+  display: inline-block;
+}
+
+/* Marquee animation */
+@keyframes soul-marquee {
+  from { transform: translateX(0); }
+  to { transform: translateX(-50%); }
+}
+.soul-marquee {
+  animation: soul-marquee 30s linear infinite;
+}
+
+/* Text gradient for headlines */
+.soul-gradient {
+  background: linear-gradient(90deg, var(--magenta) 0%, var(--purple) 50%, var(--blue) 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+/* Animated gradient border (used by HoverGlowCard fallback + utility classes) */
+.gradient-border-anim {
+  position: relative;
+  background:
+    linear-gradient(var(--bg), var(--bg)) padding-box,
+    linear-gradient(120deg, var(--magenta), var(--purple), var(--blue), var(--magenta)) border-box;
+  background-size: 100% 100%, 300% 100%;
+  border: 1.5px solid transparent;
+  animation: gradient-pan 8s linear infinite;
+}
+@keyframes gradient-pan {
+  0%   { background-position: 0% 0%, 0% 50%; }
+  100% { background-position: 0% 0%, 300% 50%; }
+}
+
+/* Marquee animation */
+.soul-marquee-fast {
+  animation: soul-marquee 18s linear infinite;
+}
+
+/* 3D flip helpers */
+.preserve-3d { transform-style: preserve-3d; }
+.backface-hidden { backface-visibility: hidden; -webkit-backface-visibility: hidden; }
+
+/* Reveal-up initial state for non-GSAP fallback */
+.fade-init {
+  opacity: 0;
+  transform: translateY(40px);
+}
+
+/* Subtle shimmer text for hero accents */
+@keyframes soul-shimmer {
+  0%   { background-position: 0% 50%; }
+  100% { background-position: 200% 50%; }
+}
+.soul-shimmer {
+  background: linear-gradient(90deg, var(--magenta) 0%, var(--purple) 25%, var(--blue) 50%, var(--magenta) 75%, var(--purple) 100%);
+  background-size: 200% 100%;
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  animation: soul-shimmer 8s linear infinite;
+}
+
+/* Card hover lift — intentionally minimal: image scale + arrow nudge is handled per-component.
+   Avoid drop-shadows here; the original keeps cards flat. */
+.hover-lift {
+  transition: transform 0.4s cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+.hover-lift:hover {
+  transform: translateY(-2px);
+}
+
+/* Image reveal mask */
+.img-reveal {
+  -webkit-mask-image: linear-gradient(180deg, #000 70%, transparent 100%);
+  mask-image: linear-gradient(180deg, #000 70%, transparent 100%);
+}
+
+/* Hero gradient — matches thesoul.group (blue → purple → pink) */
+.soul-hero-gradient {
+  background:
+    radial-gradient(120% 80% at 20% 0%, #6ec1ff 0%, transparent 55%),
+    radial-gradient(120% 80% at 80% 0%, #ff7aa8 0%, transparent 55%),
+    radial-gradient(120% 100% at 50% 30%, #b88cff 0%, transparent 60%),
+    linear-gradient(180deg, #cfe6ff 0%, #f3e7ff 35%, #ffe2ee 70%, #f3e7ff 100%);
+}
+
+/* Header pill — animated by GSAP on scroll (see Header.tsx) */
+.header-pill {
+  --hdr-blur: 0px;
+  --hdr-bg-alpha: 0;
+  --hdr-border-alpha: 0;
+  --hdr-shadow: 0;
+  --hdr-pad-y: 14px;
+  --hdr-pad-x: 24px;
+  --hdr-radius: 9999px;
+  --hdr-max-w: 1400px;
+
+  background: rgba(255, 255, 255, var(--hdr-bg-alpha));
+  backdrop-filter: blur(var(--hdr-blur)) saturate(180%);
+  -webkit-backdrop-filter: blur(var(--hdr-blur)) saturate(180%);
+  border: 1px solid rgba(0, 0, 0, calc(var(--hdr-border-alpha) * 0.08));
+  border-radius: var(--hdr-radius);
+  padding: var(--hdr-pad-y) var(--hdr-pad-x);
+  max-width: var(--hdr-max-w);
+  box-shadow: 0 calc(var(--hdr-shadow) * 1px) calc(var(--hdr-shadow) * 4px) rgba(0, 0, 0, calc(var(--hdr-shadow) * 0.01));
+}
+
+/* Text reveal — split by word/char, animated by GSAP on scroll (see TextReveal.tsx) */
+.reveal-init { opacity: 0; }
+.reveal-target { display: inline-block; will-change: transform, opacity; }
+.reveal-mask { display: inline-block; overflow: hidden; vertical-align: bottom; }
+.reveal-mask > .reveal-target { transform: translateY(110%); }
+
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* Glass stat card — tuned for the colorful hero gradient (matches thesoul.group 24px blur, no saturate boost) */
+.soul-glass {
+  background: rgba(255, 255, 255, 0.42);
+  backdrop-filter: blur(24px);
+  -webkit-backdrop-filter: blur(24px);
+  border: 1px solid rgba(255, 255, 255, 0.6);
+}
+
+/* Glass for floating UI over light surfaces (header pill, dropdown) — soft blur, hairline border */
+.soul-glass-nav {
+  background: rgba(255, 255, 255, 0.94);
+  backdrop-filter: blur(20px) saturate(180%);
+  -webkit-backdrop-filter: blur(20px) saturate(180%);
+  border: 1px solid rgba(0, 0, 0, 0.08);
+  box-shadow: 0 12px 40px -12px rgba(0, 0, 0, 0.12);
+}
+
+/* Trapezoid card — clip-path skews right side inward */
+.soul-trap {
+  clip-path: polygon(0 0, 100% 0, 92% 100%, 0 100%);
+}
+.soul-trap-right {
+  clip-path: polygon(8% 0, 100% 0, 100% 100%, 0 100%);
+}
+
+/* Award marquee */
+@keyframes soul-marquee-x {
+  from { transform: translateX(0); }
+  to { transform: translateX(-50%); }
+}
+.soul-marquee-track {
+  animation: soul-marquee-x 40s linear infinite;
+}
+@media (prefers-reduced-motion: reduce) {
+  .soul-marquee-track { animation: none; }
+}

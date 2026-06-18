@@ -1,0 +1,76 @@
+{
+  "hero": {
+    "title": "Dịch vụ sản xuất cho thuê",
+    "subtitle": "Từ ý tưởng đến bản giao cuối cùng — đội ngũ sản xuất từng đoạt giải với công nghệ AI tiên tiến.",
+    "eyebrow": "Dịch vụ sản xuất"
+  },
+  "intro": {
+    "eyebrow": "Năng lực sản xuất",
+    "title": "Sản xuất chuyên nghiệp cho mọi nhu cầu",
+    "text": "Dù bạn cần AI production cắt giảm 90% chi phí, video chất lượng cao, animation 2D/3D hay localization đa ngôn ngữ — chúng tôi có đội ngũ và công nghệ để thực hiện."
+  },
+  "services": [
+    {
+      "id": "ai",
+      "icon": "🤖",
+      "title": "Sản xuất hỗ trợ bởi AI cho thuê",
+      "text": "Sản xuất hỗ trợ bởi AI đã được thử nghiệm, chứng minh hiệu quả — và giờ đã sẵn sàng cho bạn. Cắt giảm đến 90% chi phí sản xuất mà không ảnh hưởng đến chất lượng.",
+      "cta": { "label": "Khám phá AI Production", "href": "/ai-production" },
+      "subs": [
+        { "icon": "🎵", "text": "Music video" },
+        { "icon": "📢", "text": "Commercials" },
+        { "icon": "🎙️", "text": "Podcast" },
+        { "icon": "🦄", "text": "Phim hoạt hình" },
+        { "icon": "🎮", "text": "Animation game" },
+        { "icon": "📱", "text": "Short vertical series" },
+        { "icon": "📦", "text": "Product review" },
+        { "icon": "🎞️", "text": "Game trailer" },
+        { "icon": "🌍", "text": "Localization & lồng tiếng" }
+      ]
+    },
+    {
+      "id": "video",
+      "icon": "🎬",
+      "title": "Sản xuất video cho thuê",
+      "text": "Từ ý tưởng đến bản giao cuối cùng, đội ngũ của chúng tôi xử lý mọi chi tiết — tạo ra video chất lượng cao, ấn tượng thị giác giúp sản phẩm của bạn tỏa sáng.",
+      "subs": [
+        { "icon": "🎥", "text": "Sản xuất chuyên nghiệp từ kịch bản đến hậu kỳ" },
+        { "icon": "📺", "text": "TVC, branded content, social video, tutorial" },
+        { "icon": "🌍", "text": "Khả năng sản xuất tại 70 quốc gia" }
+      ]
+    },
+    {
+      "id": "animation",
+      "icon": "🎨",
+      "title": "Sản xuất animation cho thuê (2D & 3D)",
+      "text": "Từ hoạt hình 2D sáng tạo đến 3D cinematic, chúng tôi mang ý tưởng của bạn vào cuộc sống với animation chất lượng cao và AI cutting-edge.",
+      "subs": [
+        { "icon": "🖌️", "text": "Animation 2D — explainer, nhân vật, motion graphics" },
+        { "icon": "🎬", "text": "Animation 3D — cinematic, product, kiến trúc" },
+        { "icon": "🤖", "text": "AI-assisted workflows cho tốc độ và chi phí tối ưu" }
+      ]
+    },
+    {
+      "id": "localisation",
+      "icon": "🌐",
+      "title": "Localisation",
+      "text": "Dịch và điều chỉnh nội dung cho các ngôn ngữ, văn hoá và khu vực khác nhau — đảm bảo thông điệp của bạn chạm đến khán giả toàn cầu.",
+      "subs": [
+        { "icon": "🗣️", "text": "Lồng tiếng đa ngôn ngữ — 21 ngôn ngữ được sản xuất nội bộ" },
+        { "icon": "📝", "text": "Subtitle, dubbing, cultural adaptation" },
+        { "icon": "💰", "text": "Chi phí thấp hơn tới 70% so với agency truyền thống" }
+      ]
+    }
+  ],
+  "partnership": {
+    "eyebrow": "Content Production Partnership",
+    "title": "Trở thành đối tác sản xuất nội dung",
+    "text": "Tham gia mạng lưới sáng tạo viên toàn cầu của chúng tôi. Làm việc từ xa, nhận thu nhập ổn định, và học hỏi từ các chuyên gia hàng đầu.",
+    "benefits": [
+      { "icon": "🌍", "title": "Cộng tác từ xa", "text": "Làm việc từ bất cứ đâu — chúng tôi là công ty remote-first thực sự." },
+      { "icon": "💵", "title": "Thu nhập ổn định", "text": "Dòng doanh thu đều đặn với các dự án dài hạn và thanh toán minh bạch." },
+      { "icon": "🎓", "title": "Cố vấn chuyên gia", "text": "Học hỏi từ các nhà sáng tạo hàng đầu và mở rộng portfolio của bạn." }
+    ],
+    "cta": { "label": "Gửi portfolio", "href": "/contacts" }
+  }
+}

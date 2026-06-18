@@ -1,0 +1,66 @@
+{
+  "hero": {
+    "title": "Cho thương hiệu & nhà quảng cáo",
+    "subtitle": "Mạng lưới nhà sáng tạo lớn nhất và chiến lược nội dung dựa trên dữ liệu, được cá nhân hóa theo mục tiêu của bạn",
+    "eyebrow": "Dành cho thương hiệu"
+  },
+  "intro": {
+    "eyebrow": "Chúng tôi không làm những điều tầm thường",
+    "title": "Đồng hành trong tăng trưởng",
+    "text": "Kết nối với mạng lưới nhà sáng tạo lớn nhất thế giới. Chuyên môn sáng tạo đã được chứng minh, phân tích dữ liệu, và tiếp cận 2,5B+ khán giả — tất cả dưới một chiếc ô."
+  },
+  "services": [
+    {
+      "id": "influencer",
+      "icon": "📣",
+      "title": "Influencer Marketing",
+      "text": "Tiếp cận mạng lưới các influencer được tuyển chọn kỹ lưỡng — những chuyên gia trong lĩnh vực của họ, đam mê mang đến các chiến dịch tạo ảnh hưởng mạnh mẽ.",
+      "subs": [
+        { "icon": "💻", "text": "Đơn giản hoá quản lý chiến dịch — tạo chiến dịch, quản lý influencer, theo dõi hiệu suất và thanh toán cho nhà sáng tạo — tất cả ở một nơi" },
+        { "icon": "🎬", "text": "Sáng tạo nội dung chân thực — hợp tác với các nhà sáng tạo bậc thầy trong kể chuyện và sáng tạo nội dung chân thực" },
+        { "icon": "👥", "text": "Tiếp cận đúng tệp khán giả — nhắm đến nhân khẩu học, sở thích và phân khúc cụ thể để tối đa hoá hiệu quả chiến dịch" }
+      ]
+    },
+    {
+      "id": "agency",
+      "icon": "🎨",
+      "title": "Creative Agency",
+      "tagline": "Chúng tôi không làm những điều tầm thường",
+      "text": "Từ chiến lược và ý tưởng đến thiết kế và triển khai, chúng tôi mang đến chuyên môn bạn cần để nổi bật giữa đám đông và đạt được mục tiêu kinh doanh. Thương hiệu của bạn có một câu chuyện — chúng tôi giúp nó vang xa và rõ ràng. Dù bạn đang ra mắt, làm mới thương hiệu hay mở rộng quy mô, chúng tôi sẽ đảm bảo cả thế giới lắng nghe.",
+      "subs": [
+        { "icon": "📱", "text": "Quản lý mạng xã hội — từ phân tích đối thủ chuyên sâu đến sản xuất nội dung và chiến lược theo xu hướng" },
+        { "icon": "💡", "text": "Sản xuất nội dung — video chất lượng cao, hoạt hình 2D & 3D, và animation AI tiên tiến" },
+        { "icon": "🤝", "text": "Quảng cáo Programmatic — tối đa hoá hiệu quả với vị trí đặt quảng cáo siêu nhắm đối tượng dựa trên dữ liệu" }
+      ]
+    },
+    {
+      "id": "licensing",
+      "icon": "📦",
+      "title": "Cấp phép",
+      "text": "Tiếp cận các thương hiệu được công nhận toàn cầu của chúng tôi để nâng tầm sản phẩm và chinh phục khán giả trên khắp thế giới.",
+      "subs": [
+        { "icon": "🌐", "text": "Cấp phép IP từ 5-Minute Crafts, 123 GO!, Bright Side, Slick Slime Sam và nhiều thương hiệu lớn" },
+        { "icon": "📈", "text": "Với lượt xem đảm bảo và vị trí chiến lược, thúc đẩy tương tác và chuyển đổi" }
+      ]
+    },
+    {
+      "id": "partnership",
+      "icon": "🚀",
+      "title": "Hợp tác thương hiệu",
+      "tagline": "Đồng hành trong tăng trưởng",
+      "text": "Với lượt xem đảm bảo và vị trí chiến lược, chúng tôi thúc đẩy tương tác và chuyển đổi, đồng thời giữ thương hiệu của bạn luôn hiện diện trong tâm trí khách hàng. Tận dụng chuyên môn sáng tạo, thương hiệu truyền thông độc quyền và khán giả khổng lồ 2,5B+ của chúng tôi để đưa thương hiệu vươn xa hơn bao giờ hết — kể cả những mục tiêu táo bạo nhất.",
+      "subs": [
+        { "icon": "📊", "text": "Chiến lược theo dữ liệu, đo lường được bằng KPI rõ ràng" },
+        { "icon": "🎯", "text": "Đội ngũ tận tâm đồng hành từ ý tưởng đến thực thi" }
+      ]
+    }
+  ],
+  "partners": [
+    "Crayola",
+    "Hasbro",
+    "Pudgy Penguins",
+    "Tencent TV",
+    "Samsung TV Plus",
+    "Banijay Kids & Family"
+  ]
+}

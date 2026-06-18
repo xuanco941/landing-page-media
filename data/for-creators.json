@@ -1,0 +1,58 @@
+{
+  "hero": {
+    "title": "Dành cho nhà sáng tạo",
+    "subtitle": "Mạng lưới nhà sáng tạo lớn nhất và chiến lược nội dung dựa trên dữ liệu, được cá nhân hóa theo mục tiêu của bạn"
+  },
+  "services": [
+    {
+      "icon": "📱",
+      "title": "Phân phối đa nền tảng",
+      "text": "Tiếp cận nhiều người hơn và đạt kết quả tốt hơn với Mạng lưới Phân phối Đa nền tảng của chúng tôi. Dễ dàng chia sẻ nội dung của bạn trên nhiều kênh để phát triển khán giả và khuếch đại tầm ảnh hưởng",
+      "points": [
+        {
+          "icon": "🎛️",
+          "text": "Định dạng nội dung tự động - Chúng tôi tự động điều chỉnh nội dung của bạn để phù hợp hoàn hảo với từng nền tảng"
+        },
+        {
+          "icon": "🌎",
+          "text": "Bản địa hóa nội dung - Dịch và tùy chỉnh nội dung cho các khu vực khác nhau — mà vẫn giữ nguyên giọng nói của bạn"
+        },
+        {
+          "icon": "💸",
+          "text": "Tăng thêm doanh thu - Chúng tôi giúp bạn mở khóa các nguồn thu nhập mới ngoài sáng tạo nội dung"
+        }
+      ]
+    },
+    {
+      "icon": "💰",
+      "title": "Quản lý tài chính MC Pay",
+      "text": "Ứng dụng tài chính toàn diện cho nhà sáng tạo YouTube và Facebook — quản lý thu nhập, nhận thanh toán nhanh, tiếp cận các khoản ứng trước, lựa chọn phương thức thanh toán linh hoạt, tiền mã hóa và tận hưởng dịch vụ hỗ trợ riêng",
+      "cta": "Tìm hiểu thêm"
+    },
+    {
+      "icon": "📊",
+      "title": "Chiến lược nội dung & phân phối",
+      "text": "Chúng tôi thành thạo việc điều chỉnh nội dung để tạo sức lan tỏa mạnh mẽ không chỉ trên mạng xã hội mà còn trên các nền tảng streaming hàng đầu",
+      "points": [
+        {
+          "icon": "📺",
+          "text": "Tiếp cận người xem trên các nền tảng streaming như Samsung TV Plus, Rakuten TV và nhiều hơn nữa"
+        },
+        {
+          "icon": "🚀",
+          "text": "Mở rộng tầm ảnh hưởng trên mạng xã hội, website và ứng dụng di động"
+        }
+      ]
+    },
+    {
+      "icon": "🎵",
+      "title": "Quản lý âm nhạc",
+      "text": "Tận dụng sức mạnh của mạng xã hội để tối đa hóa khả năng kiếm tiền từ âm nhạc và tiếp cận khán giả toàn cầu"
+    },
+    {
+      "icon": "🤝",
+      "title": "Hợp tác thương hiệu",
+      "text": "Tìm kiếm những mối hợp tác ý nghĩa và xây dựng quan hệ lâu dài, chạm đến cảm xúc của người theo dõi bạn. Chúng tôi giúp các nhà sáng tạo xây dựng mối quan hệ chuyên nghiệp, bền vững với thương hiệu — từ chiến lược, đàm phán cho đến thành công của chiến dịch"
+    }
+  ]
+}

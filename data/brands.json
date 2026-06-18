@@ -1,0 +1,206 @@
+[
+  {
+    "slug": "5-minute-crafts",
+    "name": "5-Minute Crafts",
+    "color": "#fc21c6",
+    "description": "Thương hiệu kỹ thuật số DIY có lượt xem cao nhất thế giới. 5-Minute Crafts được cả thế giới biết đến với những video thủ công DIY tích cực, vui nhộn và độc đáo. Các video trên kênh chắc chắn sẽ truyền cảm hứng và khơi dậy tia sáng sáng tạo trong mỗi chúng ta!",
+    "stats": [
+      {
+        "label": "Tổng lượt đăng ký YouTube",
+        "value": "300M+"
+      },
+      {
+        "label": "Top 5 trang Facebook toàn cầu theo lượt theo dõi",
+        "value": "Top 5"
+      },
+      {
+        "label": "Lượt đăng ký Instagram",
+        "value": "55M+"
+      },
+      {
+        "label": "Tổng lượt theo dõi TikTok",
+        "value": "20M+"
+      },
+      {
+        "label": "Được sản xuất bằng 20 ngôn ngữ",
+        "value": "20"
+      }
+    ]
+  },
+  {
+    "slug": "123-go",
+    "name": "123 GO!",
+    "color": "#4d6bce",
+    "description": "Với các mẹo làm đẹp và thời trang dễ áp dụng, những trò đùa vui nhẹ nhàng và các quan sát hài hước, 123 GO! mang đến những video giải trí và tích cực về mọi xu hướng đang hot hiện nay.",
+    "stats": [
+      {
+        "label": "Lượt đăng ký đa nền tảng",
+        "value": "180M+"
+      },
+      {
+        "label": "Lượt xem trên YouTube",
+        "value": "4.8B+"
+      },
+      {
+        "label": "Lượt theo dõi trên TikTok",
+        "value": "6.9M"
+      },
+      {
+        "label": "Được sản xuất bằng 19 ngôn ngữ",
+        "value": "19"
+      }
+    ]
+  },
+  {
+    "slug": "bright-side",
+    "name": "Bright Side",
+    "color": "#9929ea",
+    "description": "Nổi bật với các video có lồng tiếng hấp dẫn về du lịch và khám phá, phát triển bản thân, công nghệ, câu đố và văn hóa đại chúng.",
+    "stats": [
+      {
+        "label": "Lượt đăng ký đa nền tảng",
+        "value": "200M+"
+      },
+      {
+        "label": "Lượt xem trên TikTok",
+        "value": "1B+"
+      },
+      {
+        "label": "Lượt xem trên YouTube",
+        "value": "10B+"
+      },
+      {
+        "label": "Lượt theo dõi trên Facebook",
+        "value": "44M"
+      },
+      {
+        "label": "Được sản xuất bằng 17 ngôn ngữ",
+        "value": "17"
+      }
+    ]
+  },
+  {
+    "slug": "slick-slime-sam",
+    "name": "Slick Slime Sam",
+    "color": "#fc21c6",
+    "description": "Bạn đã bao giờ thấy một chú slime biết nói chưa? Vậy thì hãy gặp Slick Slime Sam! Chú ấy màu hồng, cực kỳ hài hước, và luôn sẵn sàng giúp bạn với dự án DIY hay mẹo vặt mới nhất.",
+    "stats": [
+      {
+        "label": "Tổng lượt đăng ký YouTube",
+        "value": "40M+"
+      },
+      {
+        "label": "Tổng lượt xem trên YouTube",
+        "value": "3.5B+"
+      },
+      {
+        "label": "Số phút xem trên YouTube mỗi tháng",
+        "value": "2B+"
+      },
+      {
+        "label": "Được sản xuất bằng 17 ngôn ngữ",
+        "value": "17"
+      }
+    ]
+  },
+  {
+    "slug": "5-year-crafts",
+    "name": "5-Year Crafts",
+    "color": "#4d6bce",
+    "description": "Ngay cả những thứ phức tạp cũng có thể trở nên đơn giản! Chúng tôi truyền cảm hứng để mọi người trên toàn cầu thử sức với những ý tưởng thủ công phức tạp và khám phá sở thích mới.",
+    "stats": [
+      {
+        "label": "Lượt đăng ký trên YouTube",
+        "value": "4.5M+"
+      },
+      {
+        "label": "Tổng lượt xem trên YouTube",
+        "value": "1.6B+"
+      },
+      {
+        "label": "Tổng lượt xem trên TikTok",
+        "value": "100M+"
+      }
+    ]
+  },
+  {
+    "slug": "la-la-life",
+    "name": "La La Life",
+    "color": "#9929ea",
+    "description": "Cuộc sống luôn có những thăng trầm, nhưng ở La La Life, chúng tôi chọn tập trung vào mặt tươi sáng. Những video tích cực và truyền cảm hứng của chúng tôi bao gồm nhiều chủ đề gần gũi, từ những khó khăn của tuổi teen đến mẹo vặt cuộc sống và mọi thứ ở giữa.",
+    "stats": [
+      {
+        "label": "Lượt xem trên YouTube",
+        "value": "2.5B+"
+      },
+      {
+        "label": "Lượt theo dõi trên TikTok",
+        "value": "1.3M"
+      },
+      {
+        "label": "Được sản xuất bằng 18 ngôn ngữ",
+        "value": "18"
+      }
+    ]
+  },
+  {
+    "slug": "baby-zoo",
+    "name": "Baby Zoo",
+    "color": "#fc21c6",
+    "description": "Điều gì gắn kết một chú mèo, một con nhím, một chú gấu túi và một con tê giác? Tình bạn, những bài hát vui tươi và những câu chuyện vừa học vừa chơi! Những bạn nhỏ động vật của chúng tôi hát cho khán giả nghe những bài học từ cách qua đường, đến màu sắc cầu vồng, cho đến đếm số từ 1 đến 10!",
+    "stats": [
+      {
+        "label": "Lượt đăng ký trên YouTube",
+        "value": "7M+"
+      },
+      {
+        "label": "Lượt xem trên YouTube",
+        "value": "6B+"
+      },
+      {
+        "label": "Lượt xem trung bình mỗi tháng trên YouTube",
+        "value": "200M+"
+      }
+    ]
+  },
+  {
+    "slug": "avocado-couple",
+    "name": "Avocado Couple",
+    "color": "#4d6bce",
+    "description": "Ava & Cado sẵn sàng chia sẻ với bạn những cuộc phiêu lưu lúc ngượng ngùng, lúc cay nồng, và luôn luôn hài hước.",
+    "stats": [
+      {
+        "label": "Lượt đăng ký đa nền tảng",
+        "value": "20M+"
+      },
+      {
+        "label": "Lượt xem trên YouTube",
+        "value": "3B+"
+      },
+      {
+        "label": "Được sản xuất bằng 4 ngôn ngữ",
+        "value": "4"
+      }
+    ]
+  },
+  {
+    "slug": "teen-z",
+    "name": "Teen-Z",
+    "color": "#9929ea",
+    "description": "Học cấp ba có thể khiến bạn vừa cười, vừa khóc, vừa ngượng chín mặt chỉ trong một ngày! Teen-Z sử dụng hoạt hình sáng tạo để kể những câu chuyện hài hước về học sinh khi họ yêu, kết bạn và dấn thân vào vô vàn tình huống ngượng ngùng!",
+    "stats": [
+      {
+        "label": "Lượt đăng ký đa nền tảng",
+        "value": "5M+"
+      },
+      {
+        "label": "Lượt xem trên YouTube",
+        "value": "1.3B+"
+      },
+      {
+        "label": "Được sản xuất bằng 10 ngôn ngữ",
+        "value": "10"
+      }
+    ]
+  }
+]

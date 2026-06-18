@@ -1,0 +1,69 @@
+{
+  "hero": {
+    "title": "Dịch vụ sản xuất AI",
+    "subtitle": "Nội dung hấp dẫn. Chi phí tối thiểu.",
+    "cta": "Nâng tầm sản phẩm của bạn"
+  },
+  "intro": "Quy trình sản xuất tích hợp AI của chúng tôi đã được thử nghiệm, kiểm chứng — và giờ đã sẵn sàng cho bạn",
+  "valueProps": [
+    {
+      "icon": "📊",
+      "title": "Mạng lưới nhà sáng tạo lớn nhất",
+      "text": "và chiến lược nội dung dựa trên dữ liệu, được cá nhân hóa theo mục tiêu của bạn"
+    },
+    {
+      "icon": "💰",
+      "title": "Cắt giảm đến 90% chi phí sản xuất",
+      "text": "— mà vẫn không ảnh hưởng đến chất lượng"
+    }
+  ],
+  "services1": [
+    {
+      "icon": "🎵",
+      "title": "Music video"
+    },
+    {
+      "icon": "📢",
+      "title": "Video quảng cáo"
+    },
+    {
+      "icon": "🎙️",
+      "title": "Podcast"
+    },
+    {
+      "icon": "🦄",
+      "title": "Phim hoạt hình"
+    },
+    {
+      "icon": "🎮",
+      "title": "Hoạt hình game"
+    },
+    {
+      "icon": "📱",
+      "title": "Series dọc ngắn"
+    }
+  ],
+  "services2": [
+    {
+      "icon": "📦",
+      "title": "Review sản phẩm"
+    },
+    {
+      "icon": "🎞️",
+      "title": "Trailer game"
+    },
+    {
+      "icon": "🧬",
+      "title": "Avatar AI"
+    },
+    {
+      "icon": "🌍",
+      "title": "Bản địa hóa & lồng tiếng"
+    },
+    {
+      "icon": "🕹️",
+      "title": "Hoạt hình nhân vật game"
+    }
+  ],
+  "outro": "Giờ đây bạn có thể thử nghiệm ý tưởng ngay lập tức và tùy chỉnh cho bất kỳ nền tảng hay khán giả nào"
+}
